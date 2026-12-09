@@ -1,0 +1,6 @@
+reviews:
+  profile: chill
+  auto_review:
+    enabled: false
+  path_filters:
+    - "!**"
